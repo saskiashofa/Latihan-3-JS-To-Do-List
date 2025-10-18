@@ -1,0 +1,90 @@
+body{
+    background: linear-gradient(to right, rgb(182, 182, 245), rgb(250, 186, 197));
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    padding-top: 20px;
+}
+
+h1{
+    color: rgb(51, 165, 112);
+    font-size: 40px;
+}
+
+form{
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 2px 6px rgb(51, 165, 112);
+    width: 270px;
+    text-align: center;
+}
+
+#tdInput{
+    width: 90%;
+    padding: 10px;
+    border: 1px solid #c4c4c4;
+    margin: auto;
+    margin-bottom: 20px;
+    border-radius: 5px;
+}
+
+#tdInput:focus{
+    border-color: rgb(51, 165, 112);
+    outline: none;
+}
+
+button{
+    background-color: rgb(196, 196, 248);
+    padding: 5px 14px;
+    border-color: bisque;
+    border-radius: 5px;
+    width: 100px;
+    height: 29px;
+    margin-left: 5px;
+    color: rgb(77, 133, 106);
+}
+
+button:hover{
+    background-color: rgb(255, 190, 235);
+}
+
+#error{
+    color: maroon;
+    font-size: 12px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+#daftar{
+    list-style: none;
+    color: rgb(51, 165, 112);
+    padding: 0;
+    width: 300px;
+}
+
+#daftar li {
+    background-color: white;
+    padding: 8px 10px;
+    border-radius: 5px;
+    margin-bottom: 6px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: 0.2s;
+}
+
+.done{
+    text-decoration: line-through;
+    color: gray;
+    transform: scale(0.97);
+    transition: 0.2s;
+}
+
+.invalid{
+    border-color: rgb(231, 67, 67);
+}
+
+.valid{
+    border-color: rgb(85, 255, 150);
+}
